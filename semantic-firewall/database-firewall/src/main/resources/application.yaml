@@ -1,0 +1,19 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    druid:
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      url: ${WAF_DB_URL:jdbc:mysql://127.0.0.1:3306/database_firewall?serverTimezone=UTC&userUnicode=true&useSSL=false}
+      username: ${WAF_DB_USERNAME:root}
+      password: ${WAF_DB_PASSWORD:}
+mybatis-plus:
+  type-aliases-package: edu.hdu.model
+  configuration:
+    map-underscore-to-camel-case: true
+
+aliyun:
+  dash-scope:
+    api-key: ${DASHSCOPE_API_KEY:}
+    model: "qwen-max"
+    top-p: 0.8

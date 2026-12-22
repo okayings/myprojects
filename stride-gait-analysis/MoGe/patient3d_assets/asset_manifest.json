@@ -1,0 +1,36 @@
+{
+  "three_version": "0.170.0",
+  "three_source": "https://github.com/mrdoob/three.js/tree/r170",
+  "three_license": "MIT",
+  "model_source": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+  "model_commit": "672074b73ba276876a19e8816ecdc5241817ab47",
+  "model_original_sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d",
+  "model_local_sha256": "c8ad4bf6aad983f3dfafc16191d67889360be7bf51af8bc3427fc1787d9fe8c9",
+  "model_license": "CC0-1.0",
+  "model_changes": "Retained Idle, Walking_A, Walking_B, Cheer animation metadata only; binary buffers, geometry, skeleton, materials and embedded texture unchanged.",
+  "runtime_model_changes": "Hide weapons and cape; display intact authored Walking_A full-body animation. Each completed foot event advances half a clip and one path cell. A distinct left/right pair completes one coin reward. No per-frame pose retargeting. Boots are grounded; patient support panels are split beside the avatar.",
+  "game_event_schema": 2,
+  "runtime_coin_changes": "Center of the path ahead of the character. Normal depth-tested body plus a highlighted outline for the next coin when the avatar occludes it. A left/right pair still earns one coin; visual arrival sends a session-scoped, deduplicated native-audio acknowledgement.",
+  "pickup_audio": {
+    "file": "audio/coin_pickup.wav",
+    "source": "Original synthesized bell chord for this project, 2026-11-25",
+    "duration_seconds": 0.19,
+    "sha256": "a862be6630374d9e88849da9ace549afc73e32e80fea6ebafc68b72a8189c095"
+  },
+  "prompt_audio_manifest": "audio/voice/voice_manifest.json",
+  "audio_backend": {
+    "module": "patient_audio.js",
+    "type": "Web Audio API, cached local PCM buffers",
+    "channels": "Independent voice and coin gains; sequential voice clips",
+    "native_gui_multimedia_calls": false,
+    "fallback": "Lazy system speech only if cached browser voice playback fails",
+    "change_date": "2026-11-26"
+  },
+  "measurement_scheduling": "UI3D.py requests per-process Windows HighQoS and precise-timer honoring during measurement, then restores the prior process policy. No system power-plan, priority-class or CPU-affinity change; unsupported platforms retain default scheduling.",
+  "walking_score": {
+    "source": "Previously verified stride_rehab_replay/replay.py scoring core, 2026-11-24",
+    "source_file_sha256": "c0df27f0cc10501e6bc0739b31a41f5b062650c79bc55a48543b5fc1ebec5d3e",
+    "adapter": "../patient_training_score.py",
+    "note": "Walking training score, separate from the detector quality score. Recent reference excludes the current cycle; stage reference requires explicit configuration."
+  }
+}

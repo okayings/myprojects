@@ -1,0 +1,2 @@
+# The preregistered corpus is checked byte-for-byte against its locked SHA-256.
+p2_frozen_v1.jsonl text eol=lf

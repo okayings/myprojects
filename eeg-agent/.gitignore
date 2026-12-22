@@ -1,0 +1,8 @@
+.venv/
+.venv-legacy/
+.run/
+__pycache__/
+*.egg-info/
+.env
+.env.local
+*.key

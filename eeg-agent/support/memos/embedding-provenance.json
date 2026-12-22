@@ -1,0 +1,42 @@
+{
+  "model": "Xenova/all-MiniLM-L6-v2",
+  "commit": "751bff37182d3f1213fa05d7196b954e230abad9",
+  "upstream_revision_url": "https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9",
+  "files": [
+    {
+      "rfilename": "config.json",
+      "blobId": "72147e4ff4426ebedbfa2146c4a0999def51a313",
+      "size": 650,
+      "verified_against_local_bytes": true
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "c17ed520ed8438736732a54957a69306b8822215",
+      "size": 711661,
+      "verified_against_local_bytes": true
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "37fca74771bc76a8e01178ce3a6055a0995f8093",
+      "size": 366,
+      "verified_against_local_bytes": true
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+      "size": 125,
+      "verified_against_local_bytes": true
+    },
+    {
+      "rfilename": "onnx/model_quantized.onnx",
+      "blobId": "bdb02d11c4446148e92a9210ab4d1013b3450a72",
+      "size": 22972370,
+      "lfs": {
+        "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+        "size": 22972370,
+        "pointerSize": 133
+      },
+      "verified_against_local_bytes": true
+    }
+  ]
+}

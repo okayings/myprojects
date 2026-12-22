@@ -1,0 +1,32 @@
+# Python
+venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# Model weights
+MoGe/pth/*.pt
+
+# Videos and biomechanics datasets
+*.mp4
+*.mov
+*.avi
+*.b3d
+*.zip
+data/**/*.mat
+data/*.npz
+
+# Experimental and generated outputs
+save/
+offline_output/
+foot_pressure/
+video/
+步态材料/
+
+# Generated inventory files
+project_tree.txt
+environment_before_remaining.txt

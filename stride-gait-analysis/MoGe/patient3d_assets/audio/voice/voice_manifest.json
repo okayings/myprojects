@@ -1,0 +1,57 @@
+{
+  "provider": "Microsoft Edge online speech synthesis, downloaded with edge-tts 7.3.1",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "download_date": "2026-11-25",
+  "voice_documentation": "https://learn.microsoft.com/zh-cn/azure/ai-services/speech-service/language-support",
+  "download_client_source": "https://github.com/rany2/edge-tts",
+  "provenance_note": "Fixed prompts synthesized by a speech service; not part of the KayKit or Three.js assets. No Azure SSML speaking style was applied.",
+  "rate": "-12%",
+  "volume": "-5%",
+  "pitch": "-1Hz",
+  "runtime": "Local PCM WAV playback; no online service used during training.",
+  "phrases": {
+    "左脚请加快": {
+      "file": "left_faster.wav",
+      "text": "左脚请加快。",
+      "sha256": "5570fd64b1cc2cfc8fc8cde2a700d19638fef38a35d94bcd37d57bff5f75886a",
+      "duration_seconds": 1.4427083333333333
+    },
+    "右脚请加快": {
+      "file": "right_faster.wav",
+      "text": "右脚请加快。",
+      "sha256": "3bb6c23bfe3aab6cb1a5ee2dfeb8d946f6c6d5d8cbda889cfcbfa0ab2c3864c4",
+      "duration_seconds": 1.3897916666666668
+    },
+    "请放慢左脚": {
+      "file": "left_slower.wav",
+      "text": "请放慢左脚。",
+      "sha256": "9d8211a67ede0d1937c5792e7a361850ded06a14ce4cfba7f15a1ce618f5fd00",
+      "duration_seconds": 1.4224166666666667
+    },
+    "请放慢右脚": {
+      "file": "right_slower.wav",
+      "text": "请放慢右脚。",
+      "sha256": "6ec2bcb08c12ced29a16d94a179e18db7bacf497db11b4b6343a8abe47d491e3",
+      "duration_seconds": 1.3887916666666666
+    },
+    "双脚请加快": {
+      "file": "both_faster.wav",
+      "text": "双脚请加快。",
+      "sha256": "f7331c4393e5d2256f9f6d32449db4276e2865c33f13580fccaca60b9f76eac9",
+      "duration_seconds": 1.5321666666666667
+    },
+    "双脚请放慢": {
+      "file": "both_slower.wav",
+      "text": "双脚请放慢。",
+      "sha256": "84ee739a1790156dbff699a2485e927a2225b681948d709f04a508594c441c6a",
+      "duration_seconds": 1.5139583333333333
+    },
+    "很好，请保持": {
+      "file": "keep_going.wav",
+      "text": "很好，请保持。",
+      "sha256": "8757c39a0f9433c7d5119230a650ab5e3d8d859f8b992842d8594b1e9e60f007",
+      "duration_seconds": 1.75525
+    }
+  },
+  "postprocess": "Trim long server padding while keeping 80 ms leading / 150 ms trailing silence. PCM mono 24 kHz."
+}

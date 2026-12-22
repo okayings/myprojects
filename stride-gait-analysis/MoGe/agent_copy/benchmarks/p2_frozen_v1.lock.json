@@ -1,0 +1,10 @@
+{
+  "suite": "p2-frozen-v1",
+  "sha256": "0a72531221bb4ea6a28a3fe72240f893481b5d92c84dbc56c13e4a6f14bf73e1",
+  "cases": 24,
+  "answerable": 12,
+  "unanswerable": 12,
+  "pre_freeze": "authored synthetic questions and hand-specified evidence; no retriever outputs used for labels",
+  "purpose": "first-pass held-out development evaluation; same author assembled it, no independent human annotation",
+  "candidate_gate": "complete answerable cases improve; no increase in false answers; no scope violations"
+}

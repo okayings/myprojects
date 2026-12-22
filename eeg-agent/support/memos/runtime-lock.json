@@ -1,0 +1,17 @@
+{
+  "package": "@memtensor/memos-local-plugin",
+  "version": "2.0.16-beta.1",
+  "url": "https://registry.npmjs.org/@memtensor/memos-local-plugin/-/memos-local-plugin-2.0.16-beta.1.tgz",
+  "integrity": "sha512-r0Rx49FxhFnWW2KETZ9H4we94Y2XZJO1osC14aMeiE6VyNx/t8yYhFa+hGMIjPhYLu0Q9m5ptFN7gqfBEfbGKw==",
+  "bytes": 1509211,
+  "sha256": "0fa55c67b7aee24876b36a3d0f1c28a4e3eca7cdae087b70aaa248a8af8a1d62",
+  "node": "v24.22.3",
+  "native_sqlite": {
+    "package_version": "12.10.0",
+    "file_bytes": 1918464,
+    "sha256": "c045b58a00aeb5939d77d1901df4be384dff49ec452de93fdb02efe8d25fa9f5"
+  },
+  "published_engines": {
+    "node": ">=20.0.0"
+  }
+}

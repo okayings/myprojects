@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="面向阿尔茨海默症研究的本地 EEGAgent 工作台">
+  <title>EEGAgent · 脑电工作台</title>
+  <link rel="stylesheet" href="/static/workbench.css">
+  <script type="module" src="/static/workbench.js"></script>
+</head>
+<body data-replay-enabled="false">
+  <a class="skip" href="#content">跳转到工作区</a>
+  <aside class="sidebar" id="sidebar" aria-label="主导航">
+    <a class="brand" href="#overview"><span class="brand-mark" data-icon="wave"></span><span>EEG<span class="brand-accent">Agent</span><small>NEURAL RESEARCH</small></span></a>
+    <nav id="nav"></nav>
+    <div class="sidebar-footer"><span class="status-dot"></span><span>本地研究环境</span></div>
+  </aside>
+  <div class="main-shell">
+    <header class="topbar">
+      <div class="breadcrumb"><button class="icon-button mobile-menu" type="button" aria-label="打开导航" aria-controls="sidebar" aria-expanded="false" data-action="menu" data-icon="menu"></button><span>研究工作台</span><span class="divider">/</span><strong id="breadcrumb">工作台总览</strong></div>
+      <div class="top-actions"><span class="environment"><span class="status-dot"></span><span id="environment-label">合成演示</span></span><button class="account-button" type="button" data-action="account" id="account" aria-label="账户登录"></button></div>
+    </header>
+    <main id="content" tabindex="-1"></main>
+  </div>
+  <section id="companion" class="companion" aria-label="Agent 桌宠"></section>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>请启用 JavaScript 使用 EEGAgent 工作台。</noscript>
+</body>
+</html>

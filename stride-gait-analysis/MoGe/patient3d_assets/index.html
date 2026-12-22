@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' qrc:; script-src 'self' qrc:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob:;">
+  <title>步行花园 · Stride</title>
+  <link rel="stylesheet" href="garden.css">
+</head>
+<body>
+  <main class="garden">
+    <div id="world" aria-label="三维步行花园"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-icon">✦</span><div><strong>步行花园</strong><small>每一步，都在变好</small></div></div>
+      <div class="top-actions"><span class="connection" id="connection">等待开始</span><button id="sound-toggle" title="拾取音效：开" aria-label="拾取音效：开" aria-pressed="true">♪</button><button id="fullscreen" aria-label="全屏显示">⛶</button></div>
+    </header>
+
+    <section class="journey card">
+      <div class="journey-metrics">
+        <div class="journey-count"><strong id="steps">0</strong><span> / 80 步</span></div>
+        <span class="phase-badge" id="phase-badge">准备中</span>
+        <div class="coin-count"><span class="coin-icon">✦</span><strong id="coins">0</strong><span>枚金币</span></div>
+      </div>
+      <div class="progress-track"><div id="progress"></div></div>
+      <div class="score-strip" aria-label="步行训练评分">
+        <div class="training-score" id="recent-score-card"><div><span>近期评分</span><small id="recent-score-status">准备 0/5</small></div><strong id="recent-score">—</strong><em>/100</em></div>
+        <div class="training-score" id="stage-score-card"><div><span>阶段评分</span><small id="stage-score-status">目标未设置</small></div><strong id="stage-score">—</strong><em>/100</em></div>
+      </div>
+      <p id="journey-caption" class="sr-only">第一格迈步，第二格收获金币。</p>
+    </section>
+
+    <section class="support-panel card left-panel" id="left-panel" aria-label="左脚支撑时间反馈">
+      <span class="affected-mark" id="left-affected-mark" aria-label="左脚为患侧" hidden>患</span>
+      <div class="panel-heading"><span class="foot-badge">左</span><div><h2>左脚</h2><p>支撑时间</p></div></div>
+      <div class="support-value"><strong id="left-value">—</strong><span>s</span></div>
+      <div class="support-chart" id="left-chart">
+        <div class="reference-line" id="left-reference-line"><span id="left-reference-label"></span></div>
+        <div class="bar-space"><div class="support-bar" id="left-bar"></div></div>
+      </div>
+      <div class="panel-footer" id="left-cycles">等待第一个完整周期</div>
+    </section>
+    <section class="support-panel card right-panel" id="right-panel" aria-label="右脚支撑时间反馈">
+      <span class="affected-mark" id="right-affected-mark" aria-label="右脚为患侧" hidden>患</span>
+      <div class="panel-heading"><span class="foot-badge">右</span><div><h2>右脚</h2><p>支撑时间</p></div></div>
+      <div class="support-value"><strong id="right-value">—</strong><span>s</span></div>
+      <div class="support-chart" id="right-chart">
+        <div class="reference-line" id="right-reference-line"><span id="right-reference-label"></span></div>
+        <div class="bar-space"><div class="support-bar" id="right-bar"></div></div>
+      </div>
+      <div class="panel-footer" id="right-cycles">等待第一个完整周期</div>
+    </section>
+
+    <div class="live-cue" id="live-cue" role="status" hidden></div>
+    <div class="prompt" id="prompt" role="status" aria-live="polite"><span class="prompt-symbol">✦</span><div><strong id="prompt-text">等医生准备好，我们一起出发。</strong><small id="prompt-detail">左右脚各走一步，完成一组收获金币。</small></div></div>
+    <div class="coin-toast" id="coin-toast">✦ +1 <span>双脚完成，走得真好</span></div>
+    <div id="loading"><div class="loading-orbit"></div><strong>正在准备你的步行花园</strong><span>即将见到新的步行伙伴</span></div>
+    <div id="error" role="alert" hidden></div>
+  </main>
+  <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+  <script type="module" src="garden.js"></script>
+</body>
+</html>

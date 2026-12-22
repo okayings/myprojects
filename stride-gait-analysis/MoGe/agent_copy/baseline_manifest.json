@@ -1,0 +1,38 @@
+[
+  {
+    "Path": "D:\\stride\\MoGe\\UI.py",
+    "Hash": "E5B66756F88099D437D1238699747BF877F68B61F8500985501F65D9C034CF6A"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\parameter_get.py",
+    "Hash": "B6DD220D48324AF97E802321416E56CB28C559E70BA47CC892433D63FD64A08E"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\offline_analysis.py",
+    "Hash": "FF3B14F9D43DF6284C37CD1900FD7FD624AD3AAFA1E0923E1048286AAE600D9F"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\UI3.0.py",
+    "Hash": "927C725B3FC65A4BF9418CB81976B65370301D75FB3E961CB563EC8D92EF753C"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\UI3D.py",
+    "Hash": "DC3939E30ED2E10ACD99784983F2064BF34125948B49E60A907220CD88F60F73"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\parameter3.0.py",
+    "Hash": "64423BA0CB774A85E5C5E10779CF57C0F620D2E757A8C48021B931566E0C7A77"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\patient3d.py",
+    "Hash": "B0DBF71E79788BDC2C89E4D087922A435288566174CD6CDE5A27913A28CF85AD"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\patient_audio.py",
+    "Hash": "0549C45E65882FEC357BC6D4640E946740112544CEEC47E7DB08C65CDC76D9F0"
+  },
+  {
+    "Path": "D:\\stride\\MoGe\\patient_training_score.py",
+    "Hash": "8E0B67BB2F0F55B8F664C35B1AC2C20D1FABC91C790755BBCFE8CD63B07661C8"
+  }
+]

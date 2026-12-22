@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eegagent-memory-lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1,<2",
+    "langgraph-checkpoint-sqlite>=3,<4",
+    "pydantic>=2,<3",
+]
+
+[project.optional-dependencies]
+service = ["fastapi>=0.120,<1", "uvicorn>=0.34,<1", "mcp>=1.20,<2"]
+capture = ["pylsl>=1.19.1,<2", "numpy>=2.2,<3", "mne>=1.9,<2", "scipy>=1.13,<2", "h5py>=3.11,<4"]
+
+[tool.setuptools.packages.find]
+include = ["eeg_memory*"]
+
+[tool.setuptools.package-data]
+eeg_memory = ["web/*.html", "web/*.css", "web/*.js"]
