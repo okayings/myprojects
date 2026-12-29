@@ -79,7 +79,7 @@ class CoachClient(QObject):
         executable = ROOT / "venv" / "coach" / "Scripts" / "python.exe"
         if not executable.is_file():
             self.pending.clear()
-            self.problem.emit("尚未安装教练独立环境，请按 docs/rehab_agent_workflow.md 安装")
+            self.problem.emit("未检测到康复教练运行环境")
             return False
         environment = QProcessEnvironment.systemEnvironment()
         environment.insert("PYTHONIOENCODING", "utf-8")

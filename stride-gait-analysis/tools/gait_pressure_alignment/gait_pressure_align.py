@@ -1,6 +1,6 @@
 """Align Walking Garden TXT cycles with plantar-pressure stance CSV exports.
 
-Standard library only. No input files are changed. See README.md for definitions.
+Standard library only. No input files are changed.
 """
 from __future__ import annotations
 
